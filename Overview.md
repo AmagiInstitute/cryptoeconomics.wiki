@@ -7,7 +7,7 @@ Cryptoeconomics describe socio-technical systems, such as DAOs, in which trust i
 Cryptoeconomic systems are complex.
 This project is an attempt to develop a practical design framework which can make work with cryptoeconomic systems easier. 
 
-* Cryptoeconomics brief intro (TBA)
+* [Cryptoeconomics brief intro](https://github.com/AmagiInstitute/cryptoeconomics/wiki/Cryptoeconomics-brief-intro)
 * Documentation requirements (TBA)
 
 ###  What this wiki is not
