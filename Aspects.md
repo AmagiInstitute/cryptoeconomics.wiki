@@ -23,7 +23,7 @@ There are two upgrade types:
 4.1 Is it possible to break the System by excessively usage?
 
 Examples: 
-* Any public collection with write-access with can be spammed. A loop over this collection will cause AoG exception, breaking whole System.
+* Any public collection with write-access can be spammed. A loop over this collection will cause AoG exception, breaking whole System.
 
 ## 5. Sustainability
 5.1 Is there any strategy for User to gain excessive finance power or control over System?
